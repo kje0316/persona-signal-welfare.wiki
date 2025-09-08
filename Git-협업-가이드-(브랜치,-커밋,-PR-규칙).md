@@ -142,10 +142,17 @@ feat: Implement initial FastAPI backend structure
 7.  **PR Merge:**
     * 필수 승인 수 및 CI 테스트가 통과되면 `Merge pull request` 버튼이 활성화됩니다.
     * `dev` 브랜치로 병합합니다.
-8.  **로컬 브랜치 정리 (선택):**
+8.  **로컬 브랜치 정리 :**
     * Merge 완료 후, 로컬 `feature` 브랜치를 삭제합니다.
     ```bash
+    #1. dev 브랜치로 이동
+    git checkout dev
+    #2. 최신 dev 브랜치 내용을 로컬로 가져오기
+    git pull origin dev
+    #3. merge 완료된 로컬 브랜치 삭제
     git branch -d feature/my-new-feature
+    #4. 원격 브랜치 삭제 
+    git push origin --delete feature/my-new-feature
     ```
 
 ---
