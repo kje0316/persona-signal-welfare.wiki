@@ -6,8 +6,8 @@
 | 이름 | GitHub ID | 담당 주요 모듈 |
 |---|---|---|
 | [김정은] | [@kje0316](https://github.com/kje0316) | RAG 기반 AI 페르소나 생성 |
-| [박주원] | [@parkjuwon-ai] | 위기 신호 예측 |
-| [김세진] | [@Jojin-gorilla] | 복지 서비스 추천 |
+| [박주원] | [@parkjuwon-ai](https://github.com/parkjuwon-ai) | 위기 신호 예측 |
+| [김세진] | [@Jojin-gorilla](https://github.com/Jojin-gorilla) | 복지 서비스 추천 |
 
 ## 2. 각 팀원별 주요 책임 영역
 
