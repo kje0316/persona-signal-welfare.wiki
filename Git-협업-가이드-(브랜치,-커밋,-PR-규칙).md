@@ -117,6 +117,19 @@ feat: Implement initial FastAPI backend structure
     ```
 3.  **기능 개발 및 커밋 수행:**
     * 작업을 진행하고, 커밋 컨벤션에 맞춰 `git add`, `git commit`을 반복합니다.
+    * **커밋은 기능 단위로 작게 나누어 하는 것을 권장합니다.**
+    ```bash
+    # 변경된 파일을 Git의 Staging Area에 추가합니다.
+    # 모든 변경 파일을 추가할 경우:
+    git add .
+    # 특정 파일만 추가할 경우:
+    # git add src/ai_modules/persona_generation/core.py
+    # git add src/backend/services/orchestrator.py
+
+    # 추가된 변경 사항을 로컬 저장소에 커밋합니다.
+    # 커밋 메시지는 '커밋 컨벤션'을 준수합니다.
+    git commit -m "feat: Implement basic persona data structure"
+    ```
 4.  **로컬 브랜치를 GitHub에 푸시:**
     ```bash
     git push origin feature/my-new-feature
