@@ -1,4 +1,4 @@
-# 🧭 persona-signal-welfare 프로젝트 Wiki
+# 🧭 persona-signal-welfare
 
 우리 프로젝트의 모든 지식과 기록을 담는 중앙 지식 베이스입니다.
 
