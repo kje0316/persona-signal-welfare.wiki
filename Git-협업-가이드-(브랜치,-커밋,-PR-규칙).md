@@ -153,6 +153,9 @@ feat: Implement initial FastAPI backend structure
     git branch -d feature/my-new-feature
     #4. 원격 브랜치 삭제 
     git push origin --delete feature/my-new-feature
+
+    #새로운 브랜치로 작업 시작 ~
+    git checkout -b new-branch
     ```
 
 ---
