@@ -26,3 +26,4 @@
 * **[김세진]**
     * **담당 모듈:** `src/ai_modules/recommendation/` (복지 서비스 추천 모델 개발 및 테스트)
     * **데이터:** 복지 서비스 추천에 필요한 DB 구축 및 관리 (`src/data/welfare_service_db/`)
+    * **데이터:** crawling 및 api를 통해 외부 데이터 추가 및 DB와 Data Analysis 진행
